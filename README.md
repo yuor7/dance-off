@@ -100,8 +100,8 @@ This project follows best practices for remote team collaboration:
 - **Code Review**: Pull request template included
 
 ## 📱 Demo
+https://youtu.be/SXbzGObrOD4 
 
-[Add your demo video link or GIF here]
 
 ## 🧪 Testing
 ```bash
@@ -109,10 +109,7 @@ npm run test
 npm run type-check
 ```
 
-## 📄 License
-
-MIT
 
 ## 👤 Author
 
-Your Name - [GitHub Profile](https://github.com/YOUR_USERNAME)
+Rahul-https://github.com/yuor7
